@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV. Sinar Graha Mitra - Solusi Produksi Pertanian</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        body { font-family: 'Poppins', sans-serif; scroll-behavior: smooth; }
+        
+        .hero-bg {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+                        url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?q=80&w=2000&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        /* Kelas untuk link navigasi yang sedang aktif */
+        .nav-active {
+            color: #16a34a !important; /* text-green-600 */
+            font-weight: 700;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-green-700">Sinar Graha Mitra</div>
+            
+            <div class="hidden md:flex space-x-8 font-medium" id="desktop-menu">
+                <a href="#home" class="nav-link hover:text-green-600 transition">Beranda</a>
+                <a href="#about" class="nav-link hover:text-green-600 transition">Tentang Kami</a>
+                <a href="#products" class="nav-link hover:text-green-600 transition">Produk</a>
+                <a href="#contact" class="nav-link hover:text-green-600 transition">Kontak</a>
+            </div>
+
+            <div class="flex items-center space-x-4">
+                <a href="https://wa.me/6281340877014" target="_blank" class="hidden md:block bg-green-600 text-white px-5 py-2 rounded-full hover:bg-green-700 transition shadow-md">Hubungi Kami</a>
+                
+                <button id="menu-btn" class="md:hidden text-gray-700 focus:outline-none">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 flex flex-col p-4 space-y-4 shadow-inner">
+            <a href="#home" class="mobile-link py-2 border-b border-gray-50 hover:text-green-600">Beranda</a>
+            <a href="#about" class="mobile-link py-2 border-b border-gray-50 hover:text-green-600">Tentang Kami</a>
+            <a href="#products" class="mobile-link py-2 border-b border-gray-50 hover:text-green-600">Produk</a>
+            <a href="#contact" class="mobile-link py-2 hover:text-green-600">Kontak</a>
+            <a href="https://wa.me/6281340877014" target="_blank" class="bg-green-600 text-white px-5 py-3 rounded-lg text-center font-bold">
+                <i class="fab fa-whatsapp mr-2"></i> WhatsApp Kami
+            </a>
+        </div>
+    </nav>
+
+    <header id="home" class="hero-bg h-[650px] flex items-center justify-center text-center text-white px-4">
+        <div>
+            <h1 class="text-4xl md:text-6xl font-bold mb-4 drop-shadow-lg">Mitra Terpercaya Pertanian Indonesia</h1>
+            <p class="text-lg md:text-xl mb-8 max-w-2xl mx-auto text-gray-100">Solusi terbaik untuk budidaya Padi, Kelapa Sawit, dan tanaman hortikultura lainnya.</p>
+            <a href="#products" class="bg-green-600 hover:bg-green-700 text-white px-8 py-3 rounded-lg font-semibold text-lg transition shadow-xl inline-block">Lihat Produk Unggulan</a>
+        </div>
+    </header>
+
+    <section id="about" class="py-24 bg-white">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold text-gray-900 mb-6 border-b-4 border-green-600 inline-block pb-2">Tentang Kami</h2>
+            <p class="max-w-4xl mx-auto text-gray-600 text-lg leading-relaxed mb-12">
+                CV. Sinar Graha Mitra bergerak di bidang usaha produksi, perdagangan, dan pendistribusian pupuk, obat-obatan, serta alat-alat pertanian. Kami mengedepankan prinsip inovatif, dinamis, dan konsisten dalam memberikan pelayanan profesional terbaik bagi mitra kami.
+            </p>
+            
+            <div class="grid md:grid-cols-2 gap-10 text-left">
+                <div class="bg-green-50 p-8 rounded-xl border-l-8 border-green-600 shadow-sm">
+                    <h3 class="text-2xl font-bold text-green-800 mb-4"><i class="fas fa-eye mr-2"></i> Visi</h3>
+                    <p class="italic text-gray-700">"Menjadi Mitra dan Kemitraan yang memuaskan dalam mendistribusikan sarana produksi pertanian."</p>
+                </div>
+                <div class="bg-gray-100 p-8 rounded-xl border-l-8 border-gray-400 shadow-sm">
+                    <h3 class="text-2xl font-bold text-green-800 mb-4"><i class="fas fa-bullseye mr-2"></i> Misi</h3>
+                    <ul class="list-disc ml-5 text-gray-700 space-y-2">
+                        <li>Membangun jalur distribusi yang efisien dan efektif.</li>
+                        <li>Melakukan pelayanan maksimal demi tujuan bersama.</li>
+                        <li>Mengedepankan komunikasi sebagai bentuk pelayanan.</li>
+                        <li>Menjaga komitmen dan kepercayaan pelanggan.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="products" class="py-24 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-900 border-b-4 border-green-600 inline-block pb-2">Produk Unggulan</h2>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="bg-white p-8 rounded-2xl shadow-lg border-t-8 border-green-600 hover:shadow-2xl transition duration-300">
+                    <h3 class="text-2xl font-bold mb-6 flex items-center text-green-700">
+                        <i class="fas fa-seedling mr-3"></i> Pupuk Kimia, Hayati & Organik
+                    </h3>
+                    <div class="grid grid-cols-2 gap-3 text-sm text-gray-600">
+                        <p>• Urea Nitrea (Prill/Granul)</p> <p>• Phonska Plus</p>
+                        <p>• SP36 & SP26</p> <p>• ZA & ZA Plus</p>
+                        <p>• NPK Kebomas & Pelangi</p> <p>• Rockphospat</p>
+                        <p>• KCL, ZK, TSP</p> <p>• Urea Daun Buah</p>
+                        <p>• Dolomite & Kieserite</p> <p>• Kapur Pertanian</p>
+                        <p>• Borate</p> <p>• Pupuk Organik</p>
+                    </div>
+                </div>
+
+                <div class="bg-white p-8 rounded-2xl shadow-lg border-t-8 border-orange-500 hover:shadow-2xl transition duration-300">
+                    <h3 class="text-2xl font-bold mb-6 flex items-center text-orange-600">
+                        <i class="fas fa-bug mr-3"></i> Pestisida
+                    </h3>
+                    <div class="grid grid-cols-2 gap-3 text-sm text-gray-600">
+                        <p>• Sidamin</p> <p>• Amegrass</p>
+                        <p>• Sidaron</p> <p>• Sidatop</p>
+                        <p>• Sidalaris</p> <p>• Sidatan</p>
+                        <p>• Musi</p> <p>• Sidazol</p>
+                        <p>• Sidarat</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="bg-gray-900 text-white py-20">
+        <div class="container mx-auto px-6 grid md:grid-cols-2 gap-12">
+            <div>
+                <h2 class="text-3xl font-bold mb-6 text-green-500">CV. Sinar Graha Mitra</h2>
+                <p class="mb-6 text-gray-400">Siap berkontribusi dalam meningkatkan hasil pertanian Indonesia melalui produk berkualitas dan dedikasi tinggi.</p>
+                <div class="space-y-4">
+                    <p class="flex items-start"><i class="fas fa-map-marker-alt mt-1 mr-4 text-green-500 w-5"></i> Jl. Tanjung Raya II, Komp. Damai Residen 2 No.5 RT002/RW019 Kel. Saigon, Kec. Pontianak Timur, Kota Pontianak</p>
+                    <p class="flex items-center"><i class="fas fa-phone mr-4 text-green-500 w-5"></i> 081340877014</p>
+                    <p class="flex items-center"><i class="fas fa-envelope mr-4 text-green-500 w-5"></i> cvsinargrahamitra@gmail.com</p>
+                </div>
+            </div>
+            <div class="bg-gray-800 p-8 rounded-lg border border-gray-700 shadow-xl self-center">
+                <h3 class="text-xl font-bold mb-4 text-white text-center md:text-left">Ada Pertanyaan?</h3>
+                <p class="text-gray-400 mb-6 text-center md:text-left">Klik tombol di bawah untuk konsultasi produk atau pemesanan langsung via WhatsApp.</p>
+                <a href="https://wa.me/6281340877014" target="_blank" class="block text-center bg-green-600 hover:bg-green-700 text-white font-bold py-4 rounded-lg transition transform hover:-translate-y-1">
+                    <i class="fab fa-whatsapp mr-2"></i> Kirim Pesan Sekarang
+                </a>
+            </div>
+        </div>
+        <div class="border-t border-gray-800 mt-16 pt-8 text-center text-gray-500 text-sm">
+            &copy; 2024 CV. Sinar Graha Mitra. Semua Hak Dilindungi.
+        </div>
+    </footer>
+
+    <script>
+        // 1. Variabel Elemen
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const navLinks = document.querySelectorAll('.nav-link');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+        const sections = document.querySelectorAll('header, section');
+
+        // 2. Fungsi Toggle Menu Mobile
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            // Ganti ikon bars ke times (X)
+            const icon = menuBtn.querySelector('i');
+            icon.classList.toggle('fa-bars');
+            icon.classList.toggle('fa-times');
+        });
+
+        // 3. Menutup Menu Mobile Saat Link Diklik
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                const icon = menuBtn.querySelector('i');
+                icon.classList.add('fa-bars');
+                icon.classList.remove('fa-times');
+            });
+        });
+
+        // 4. Highlight Navigasi Saat Scroll (ScrollSpy)
+        window.addEventListener('scroll', () => {
+            let current = "";
+            
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                // Offset 100 agar link berubah warna sebelum benar-benar sampai di atas
+                if (pageYOffset >= (sectionTop - 100)) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('nav-active');
+                if (link.getAttribute('href').includes(current)) {
+                    link.classList.add('nav-active');
+                }
+            });
+        });
+
+        // 5. Animasi Scroll Halus untuk Browser Lama (Opsional)
+        // Tailwind default scroll-behavior: smooth sudah cukup untuk browser modern.
+    </script>
+
+</body>
+</html>
